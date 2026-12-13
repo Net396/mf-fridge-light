@@ -7,7 +7,7 @@ import os
 
 TEXT = (
     "3 a.m.: he ate the last dumpling 'to check it hadn't gone bad,' "
-    "then blamed the cat at breakfast — I lit the whole crime."
+    "then blamed the cat at breakfast — I lit the whole crime scene."
 )
 
 
